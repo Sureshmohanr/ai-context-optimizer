@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+dist/
+build/
+*.egg-info/
+.context*.json
+coverage.xml
+.coverage

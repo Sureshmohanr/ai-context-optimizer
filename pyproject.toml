@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-context-optimizer"
+version = "0.1.0"
+description = "Offline, budget-bounded source context selection for AI coding assistants"
+requires-python = ">=3.10"
+license = "MIT"
+readme = "README.md"
+authors = [{name = "Suresh Mohan"}]
+dependencies = []
+
+[project.scripts]
+ai-context-optimizer = "context_optimizer.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["context_optimizer*"]

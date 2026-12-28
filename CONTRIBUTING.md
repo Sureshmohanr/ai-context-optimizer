@@ -1,0 +1,2 @@
+# Contributing
+Open a focused issue with a fictional or independently owned example. For code changes, keep the runtime dependency-free unless justified, explain changes to privacy/budget behavior, add regression tests, run the test suite and static policy check, and update documentation. Submit original or properly licensed material only. Never include confidential files, credentials or employer-owned code. Disclose AI assistance where relevant.
