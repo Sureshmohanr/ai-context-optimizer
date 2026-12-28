@@ -80,7 +80,7 @@ class OptimizerTests(unittest.TestCase):
         self.assertEqual(report.counts["possible_secret"], 1)
 
     def test_binary_nonutf8_and_oversize(self):
-        self.write("nul.py", b"foo\x00bar")
+        self.write("binary_sample.py", b"foo\x00bar")
         self.write("invalid.py", b"\xff\xfe")
         self.write("large.py", "a" * 100)
         _, _, report = self.build(max_file_bytes=50)
